@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,699220,e=>{"use strict";var t=e.i(618566),u=e.i(271645);function o(){let e=(0,t.useRouter)();return(0,u.useEffect)(()=>{e.replace("/online-store")},[e]),null}e.s(["default",()=>o])}]);
