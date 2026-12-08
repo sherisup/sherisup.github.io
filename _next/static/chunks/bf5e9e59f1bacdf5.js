@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,792251,t=>{"use strict";var e=t.i(843476),o=t.i(523676);function i(){return(0,e.jsx)(o.AdBoardPanel,{})}t.s(["default",()=>i])}]);
