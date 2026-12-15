@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vitals Supergreens Stack – VITALS</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231f5e3a'/%3E%3Cpath d='M10 10l6 13 6-13' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+:root{--g:#1f5e3a;--g2:#2e7d4f;--g3:#eaf3ec;--ink:#121412;--mut:#5f6b63;--line:#e3e8e4;--bg:#ffffff}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.bar{background:var(--g3);color:var(--g);font-size:12px;letter-spacing:.08em;text-transform:uppercase;display:flex;justify-content:center;gap:48px;padding:9px 16px;font-weight:600}
+.bar span{display:flex;align-items:center;gap:8px}
+.bar svg{width:14px;height:14px}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.hdr{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:14px 32px}
+nav{display:flex;gap:26px;font-size:14px;color:#2a2f2b}
+nav a{padding:4px 0;border-bottom:2px solid transparent}
+nav a.on{border-color:var(--g)}
+.logo{font-size:22px;letter-spacing:.46em;font-weight:600;color:var(--g);padding-left:.46em}
+.icons{display:flex;justify-content:flex-end;gap:18px;color:#2a2f2b}
+.icons svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.6}
+.cart{position:relative}.cart i{position:absolute;top:-6px;right:-8px;background:var(--g);color:#fff;border-radius:999px;font-size:10px;font-style:normal;width:16px;height:16px;display:grid;place-items:center}
+.crumbs{max-width:1280px;margin:0 auto;padding:16px 32px 0;font-size:12px;color:var(--mut)}
+.pdp{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:56px;padding:18px 32px 64px}
+.gal{position:sticky;top:84px;align-self:start}
+.hero{position:relative;border-radius:14px;overflow:hidden;background:#dfe9e0;aspect-ratio:1/1}
+.hero img{width:100%;height:100%;object-fit:cover;display:block}
+.pill{position:absolute;left:22px;top:22px;background:rgba(255,255,255,.94);border-radius:999px;padding:7px 14px 7px 9px;display:flex;align-items:center;gap:9px;font-size:12px;color:#1b2a20;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+.pill b{display:grid;place-items:center;width:26px;height:26px;border-radius:999px;background:var(--g);color:#fff;font-size:12px}
+.pill .st{color:#e3a51a;letter-spacing:1px}
+.ov{position:absolute;left:28px;top:84px;max-width:300px;color:#fff;text-shadow:0 2px 16px rgba(0,0,0,.35)}
+.ov h2{font-size:30px;line-height:1.12;font-weight:700;letter-spacing:-.01em}
+.ov p{margin-top:10px;font-size:13px;opacity:.95}
+.badge{position:absolute;left:24px;bottom:24px;width:84px;height:84px;border-radius:999px;background:rgba(255,255,255,.95);display:grid;place-items:center;text-align:center;font-size:9px;line-height:1.15;font-weight:700;color:var(--g);letter-spacing:.04em;box-shadow:0 4px 18px rgba(0,0,0,.14)}
+.badge small{display:block;font-size:14px;letter-spacing:0}
+.thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:12px}
+.thumbs div{aspect-ratio:1/1;border-radius:10px;overflow:hidden;border:2px solid transparent;background:#eef2ee;cursor:pointer}
+.thumbs div.on{border-color:var(--ink)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.buy{padding-top:6px}
+.stars{display:flex;align-items:center;gap:10px;font-size:13px;color:#2a2f2b}
+.stars .s{color:#e3a51a;letter-spacing:2px;font-size:15px}
+.stars u{text-decoration:underline;text-underline-offset:3px;color:var(--mut)}
+.kicker{margin-top:16px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--g2);font-weight:700}
+h1{font-size:34px;line-height:1.1;letter-spacing:-.02em;margin-top:8px;font-weight:700}
+.lead{margin-top:14px;color:#2f3a33;font-size:15px}
+.checks{margin-top:16px;display:grid;gap:9px;font-size:14px}
+.checks li{list-style:none;display:flex;gap:10px;align-items:flex-start}
+.checks svg{width:18px;height:18px;flex:none;margin-top:2px}
+.lbl{margin-top:24px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);font-weight:700;display:flex;justify-content:space-between}
+.lbl b{color:var(--ink)}
+.opts{display:flex;gap:10px;margin-top:10px}
+.opt{border:1px solid #c9d2cc;border-radius:999px;padding:9px 18px;font-size:14px;cursor:pointer;background:#fff}
+.opt.on{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.plans{display:grid;gap:10px;margin-top:10px}
+.plan{border:1px solid #c9d2cc;border-radius:14px;padding:14px 16px;display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;cursor:pointer;position:relative;background:#fff}
+.plan.on{border-color:var(--g);background:#f5faf6;box-shadow:inset 0 0 0 1px var(--g)}
+.plan .r{width:18px;height:18px;border-radius:999px;border:2px solid #b7c4bb;display:grid;place-items:center}
+.plan.on .r{border-color:var(--g)}.plan.on .r:after{content:"";width:9px;height:9px;border-radius:999px;background:var(--g)}
+.plan .t{font-weight:600;font-size:15px}.plan .d{font-size:12.5px;color:var(--mut);margin-top:2px}
+.plan .p{font-weight:700;font-size:17px;text-align:right}.plan .p s{display:block;font-weight:400;color:var(--mut);font-size:12px}
+.tag{position:absolute;right:14px;top:-10px;background:var(--g);color:#fff;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:999px}
+.cta{margin-top:18px;display:grid;gap:10px}
+.btn{height:52px;border-radius:999px;border:0;font-size:15px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:12px;letter-spacing:.02em}
+.btn.add{background:var(--ink);color:#fff}
+.btn.add span{opacity:.75;font-weight:500}
+.btn.shop{background:#5a31f4;color:#fff;font-weight:600}
+.btn.shop b{font-weight:800;font-style:italic;letter-spacing:-.02em}
+.trust{margin-top:16px;display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}
+.trust span{display:flex;gap:6px;align-items:center}
+.acc{margin-top:22px;border-top:1px solid var(--line)}
+.acc details{border-bottom:1px solid var(--line)}
+.acc summary{list-style:none;cursor:pointer;padding:15px 0;font-weight:600;font-size:14px;display:flex;justify-content:space-between}
+.acc summary:after{content:"+";font-weight:400;color:var(--mut)}
+.acc details[open] summary:after{content:"–"}
+.acc p{padding:0 0 16px;color:#3a443d;font-size:14px}
+.press{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fafcfa}
+.press div{max-width:1280px;margin:0 auto;padding:22px 32px;display:flex;justify-content:space-between;align-items:center;color:#8a948d;font-size:13px}
+.press b{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:#6d776f;letter-spacing:.02em}
+.feat{max-width:1280px;margin:0 auto;padding:64px 32px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.feat article{background:var(--g3);border-radius:16px;padding:28px}
+.feat h3{font-size:34px;color:var(--g);letter-spacing:-.02em}.feat h4{margin-top:4px;font-size:15px}.feat p{margin-top:8px;color:#3a443d;font-size:14px}
+.rev{max-width:1280px;margin:0 auto;padding:0 32px 72px}
+.rev h2{font-size:28px;letter-spacing:-.02em}
+.rev .g{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.rev article{border:1px solid var(--line);border-radius:14px;padding:20px}
+.rev .s{color:#e3a51a;letter-spacing:2px}.rev p{margin-top:8px;font-size:14px;color:#2f3a33}.rev small{display:block;margin-top:12px;color:var(--mut);font-size:12px}
+footer{background:#0f2a1c;color:#cfe0d4;padding:48px 32px 28px}
+footer .cols{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:28px;font-size:13px}
+footer h5{color:#fff;margin-bottom:12px;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+footer li{list-style:none;margin:6px 0}
+footer .copy{max-width:1280px;margin:36px auto 0;border-top:1px solid rgba(255,255,255,.14);padding-top:18px;display:flex;justify-content:space-between;font-size:12px;color:#9fb7a7}
+@media (max-width:900px){.pdp{grid-template-columns:1fr;gap:28px}.gal{position:static}.hdr{grid-template-columns:auto 1fr auto}.feat,.rev .g,footer .cols{grid-template-columns:1fr}.bar{gap:18px;font-size:10px}}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>60-day money-back guarantee</span>
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Free shipping on orders $50+</span>
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Get serious greens, not sugar</span>
+</div>
+<header><div class="hdr">
+  <nav><a class="on" href="#">Shop</a><a href="#">Science</a><a href="#">Reviews</a><a href="#">Learn</a><a href="#">Rewards</a></nav>
+  <a class="logo" href="#">VITALS</a>
+  <div class="icons">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+    <span class="cart"><svg viewBox="0 0 24 24"><path d="M6 7h13l-1.5 9h-10z"/><path d="M6 7L5 4H2"/><circle cx="9" cy="20" r="1.3"/><circle cx="16" cy="20" r="1.3"/></svg><i>1</i></span>
+  </div>
+</div></header>
+
+<div class="crumbs">Home / Shop / Vitals Supergreens Stack</div>
+<main class="pdp">
+  <section class="gal">
+    <div class="hero">
+      <img id="heroImg" src="hero.jpg" alt="Vitals Supergreens Stack">
+      <div class="pill"><b>✓</b><span><strong>Clinician’s Choice</strong> <span class="st">★★★</span> 2026 Daily Greens Award</span></div>
+      <div class="ov"><h2>Replace 20+ Supplements For Just $6.09/Day</h2><p>75 vitamins, minerals and whole-food greens in one scoop. One habit, every base covered.</p></div>
+      <div class="badge"><div><small>3RD</small>PARTY<br>TESTED</div></div>
+    </div>
+    <div class="thumbs" id="thumbs">
+      <div class="on"><img src="hero.jpg" alt=""></div>
+      <div><img src="tub.png" alt="" style="object-fit:contain;background:#eef2ee"></div>
+      <div><img src="thumb2.jpg" alt=""></div>
+      <div><img src="thumb3.jpg" alt=""></div>
+      <div><img src="thumb4.jpg" alt=""></div>
+    </div>
+  </section>
+
+  <section class="buy">
+    <div class="stars"><span class="s">★★★★★</span><strong>4.9</strong><span>|</span><u>12,460 reviews</u></div>
+    <div class="kicker">Daily greens · 30 servings</div>
+    <h1>Vitals Supergreens Stack</h1>
+    <p class="lead">75 vitamins, minerals and whole-food sourced greens in one daily scoop. Energy, gut health and immunity, without the pile of pills.</p>
+    <ul class="checks">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="#2e7d4f" stroke-width="2.4"><circle cx="12" cy="12" r="10" stroke="#cfe3d6"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>Replaces your multivitamin, probiotic, greens powder and vitamin C</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="#2e7d4f" stroke-width="2.4"><circle cx="12" cy="12" r="10" stroke="#cfe3d6"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>Third-party tested · no added sugar · vegan, gluten-free, non-GMO</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="#2e7d4f" stroke-width="2.4"><circle cx="12" cy="12" r="10" stroke="#cfe3d6"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>Tastes like fresh green juice, not grass</li>
+    </ul>
+    <div class="lbl"><span>Select flavor</span><b>Original</b></div>
+    <div class="opts"><div class="opt on">Original</div><div class="opt">Lemon Mint</div><div class="opt">Berry</div></div>
+    <div class="lbl"><span>Select plan</span></div>
+    <div class="plans">
+      <div class="plan on"><span class="tag">Most popular</span><span class="r"></span><div><div class="t">Subscribe &amp; Save 25%</div><div class="d">Delivered monthly · $1.97 per serving · pause or cancel anytime</div></div><div class="p">$59<s>$79</s></div></div>
+      <div class="plan"><span class="r"></span><div><div class="t">One-time purchase</div><div class="d">30 servings · $2.63 per serving</div></div><div class="p">$79</div></div>
+    </div>
+    <div class="cta">
+      <button class="btn add">Add to cart <span>·</span> <span>$59.00</span></button>
+      <button class="btn shop">Buy with <b>shop</b>Pay</button>
+    </div>
+    <div class="trust"><span>🚚 Free shipping</span><span>↩ 60-day guarantee</span><span>🔒 Secure checkout</span></div>
+    <div class="acc">
+      <details open><summary>What’s inside</summary><p>Spirulina, chlorella, wheatgrass, barley grass, broccoli sprout, ashwagandha, rhodiola, 7 billion CFU probiotics, digestive enzymes, vitamins A, C, D3, E, K2 and the full B-complex, zinc, magnesium and selenium.</p></details>
+      <details><summary>How to use</summary><p>One scoop in 250 ml of cold water, first thing in the morning. Shake, sip, done.</p></details>
+      <details><summary>Shipping &amp; returns</summary><p>Ships within 24 hours. Free shipping on orders over $50. Not for you? Keep the tub, get a full refund within 60 days.</p></details>
+    </div>
+  </section>
+</main>
+
+<section class="press"><div><span>As seen in</span><b>WELL+GOOD</b><b>Forbes</b><b>MEN’S HEALTH</b><b>SHAPE</b><b>Healthline</b></div></section>
+<section class="feat">
+  <article><h3>75</h3><h4>nutrients in one scoop</h4><p>Vitamins, minerals, adaptogens, probiotics and whole-food greens, dosed to work together.</p></article>
+  <article><h3>$6.09</h3><h4>per day instead of $42</h4><p>What the same stack costs when you buy twenty bottles separately.</p></article>
+  <article><h3>14 days</h3><h4>to feel the difference</h4><p>Most members report steadier energy and better digestion within two weeks.</p></article>
+</section>
+<section class="rev">
+  <h2>12,460 five-star mornings</h2>
+  <div class="g">
+    <article><div class="s">★★★★★</div><p>“Replaced my multivitamin, my probiotic and my 3pm coffee. One scoop and I’m set.”</p><small>Hannah R. · Verified buyer</small></article>
+    <article><div class="s">★★★★★</div><p>“Actually tastes good. Like a fresh green juice, zero chalky aftertaste.”</p><small>Marcus T. · Verified buyer</small></article>
+    <article><div class="s">★★★★★</div><p>“Bloating gone in a week. I’ve tried four greens powders, this is the one that stuck.”</p><small>Priya S. · Verified buyer</small></article>
+  </div>
+</section>
+<footer>
+  <div class="cols">
+    <div><h5>Vitals</h5><p style="max-width:320px;font-size:13px;color:#9fb7a7">Daily nutrition, simplified. One scoop, every base covered.</p></div>
+    <div><h5>Shop</h5><ul><li>Supergreens Stack</li><li>Starter Kit</li><li>Travel Packs</li><li>Shaker</li></ul></div>
+    <div><h5>Help</h5><ul><li>FAQ</li><li>Shipping</li><li>Returns</li><li>Contact</li></ul></div>
+    <div><h5>Company</h5><ul><li>Our science</li><li>Reviews</li><li>Rewards</li><li>Careers</li></ul></div>
+  </div>
+  <div class="copy"><span>© 2026 Vitals Nutrition Inc. · Privacy · Terms</span><span>Powered by Shopify</span></div>
+</footer>
+<script>
+document.querySelectorAll('.thumbs div').forEach(function(t){t.addEventListener('click',function(){document.querySelectorAll('.thumbs div').forEach(function(x){x.classList.remove('on')});t.classList.add('on');var img=t.querySelector('img');var h=document.getElementById('heroImg');h.src=img.getAttribute('src');h.style.objectFit=img.style.objectFit||'cover';h.style.background=img.style.background||'';});});
+document.querySelectorAll('.opt').forEach(function(o){o.onclick=function(){document.querySelectorAll('.opt').forEach(function(x){x.classList.remove('on')});o.classList.add('on');document.querySelector('.lbl b').textContent=o.textContent}});
+document.querySelectorAll('.plan').forEach(function(p){p.onclick=function(){document.querySelectorAll('.plan').forEach(function(x){x.classList.remove('on')});p.classList.add('on');document.querySelector('.btn.add span:last-child').textContent=p.querySelector('.p').firstChild.textContent+'.00'}});
+</script>
+</body>
+</html>
