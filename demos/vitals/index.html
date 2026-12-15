@@ -203,7 +203,7 @@ document.querySelectorAll('.plan').forEach(function(p){p.onclick=function(){docu
 <div id="ag"></div>
 <script>
 (function(){
-var q=new URLSearchParams(location.search);var SPEED=Math.max(.1,parseFloat(q.get('speed')||'1'));var STATIC=q.has('static');
+var q=new URLSearchParams(location.search);var SPEED=Math.max(.1,parseFloat(q.get('speed')||'2'));var STATIC=q.has('static');
 var AG=[['#7c3aed','Layout'],['#16a34a','Copy'],['#ef4444','Photos'],['#2563eb','Offer'],['#f59e0b',''],['#db2777',''],['#0891b2',''],['#65a30d',''],['#9333ea',''],['#dc2626',''],['#0d9488',''],['#ea580c','']];
 var SVG='<svg viewBox="0 0 16 20"><path d="M1.2 1.2l5.6 15.2 2.1-6.3 6.3-2.1z" fill="var(--c)" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/></svg>';
 var layer=document.getElementById('ag');
