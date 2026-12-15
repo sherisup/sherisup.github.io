@@ -107,12 +107,12 @@ html.noanim .b{opacity:1;clip-path:none!important;transform:none!important;trans
 </style>
 </head>
 <body>
-<div class="bar">
+<div class="bar b" data-r="fade">
   <span class="b" data-r="draw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>60-day money-back guarantee</span>
   <span class="b" data-r="draw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Free shipping on orders $50+</span>
   <span class="b" data-r="draw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Get serious greens, not sugar</span>
 </div>
-<header><div class="hdr">
+<header class="b" data-r="fade"><div class="hdr">
   <nav class="b" data-r="draw"><a class="on" href="#">Shop</a><a href="#">Science</a><a href="#">Reviews</a><a href="#">Learn</a><a href="#">Rewards</a></nav>
   <a class="logo b" data-r="draw" href="#">VITALS</a>
   <div class="icons b" data-r="fade">
@@ -237,7 +237,7 @@ function build(){reset();cluster();var T=1600;
  // 2) skeleton lines drawn one by one on the right
  $$('#skel i').forEach(function(bar,i){at(T+i*300,function(){stepEl(bar)})}); T+=7*300+200;
  // 3) header pieces while the photo loads
- at(T,function(){stepSel('.bar span')}); at(T+350,function(){stepEl($('.logo'))}); at(T+500,function(){stepEl($('nav'))}); at(T+650,function(){stepEl($('.icons'))}); at(T+800,function(){stepEl($('.crumbs'))}); T+=1000;
+ at(T-200,function(){reveal($('.bar'));reveal($('header'))}); at(T,function(){stepSel('.bar span')}); at(T+350,function(){stepEl($('.logo'))}); at(T+500,function(){stepEl($('nav'))}); at(T+650,function(){stepEl($('.icons'))}); at(T+800,function(){stepEl($('.crumbs'))}); T+=1000;
  // 4) the photo fills the placeholder, then the overlay bits
  at(T,function(){stepEl($('#heroImg'),curs[2])}); at(T+500,function(){stepEl($('.pill'))}); at(T+700,function(){stepEl($('.ov'))}); at(T+1000,function(){stepEl($('.badge'))}); T+=1300;
  // 5) real text replaces the skeleton, line by line
