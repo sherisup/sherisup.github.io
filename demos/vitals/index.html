@@ -93,15 +93,26 @@ footer h5{color:#fff;margin-bottom:12px;font-size:13px;letter-spacing:.1em;text-
 footer li{list-style:none;margin:6px 0}
 footer .copy{max-width:1280px;margin:36px auto 0;border-top:1px solid rgba(255,255,255,.14);padding-top:18px;display:flex;justify-content:space-between;font-size:12px;color:#9fb7a7}
 @media (max-width:900px){.pdp{grid-template-columns:1fr;gap:28px}.gal{position:static}.hdr{grid-template-columns:auto 1fr auto}.feat,.rev .g,footer .cols{grid-template-columns:1fr}.bar{gap:18px;font-size:10px}}
+
+.b{opacity:0;transform:translateY(8px);transition:opacity .38s ease,transform .38s ease}
+.b.in{opacity:1;transform:none}
+.hero.b{transform:none}
+.skel{padding-top:4px}.skel i{display:block;height:14px;border-radius:7px;background:#e4eae6;margin:16px 0}.skel i.t{height:30px;width:70%;border-radius:9px}.skel i.btn{height:48px;border-radius:999px;margin-top:26px}.skel.off{display:none}
+#ag{position:absolute;left:0;top:0;width:0;height:0;z-index:60;pointer-events:none}
+.cur{position:absolute;left:0;top:0;display:flex;align-items:flex-start;gap:3px;will-change:transform;opacity:0;transition:opacity .3s}
+.cur.on{opacity:1}
+.cur svg{width:17px;height:21px;filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.35));flex:none}
+.cur span{margin-top:13px;background:var(--c);color:#fff;font-size:10.5px;font-weight:600;padding:2px 7px;border-radius:5px;white-space:nowrap;letter-spacing:.01em;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+html.noanim .b{opacity:1;transform:none;transition:none}
 </style>
 </head>
 <body>
-<div class="bar">
+<div class="bar b">
   <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>60-day money-back guarantee</span>
   <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Free shipping on orders $50+</span>
   <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Get serious greens, not sugar</span>
 </div>
-<header><div class="hdr">
+<header class="b"><div class="hdr">
   <nav><a class="on" href="#">Shop</a><a href="#">Science</a><a href="#">Reviews</a><a href="#">Learn</a><a href="#">Rewards</a></nav>
   <a class="logo" href="#">VITALS</a>
   <div class="icons">
@@ -111,16 +122,16 @@ footer .copy{max-width:1280px;margin:36px auto 0;border-top:1px solid rgba(255,2
   </div>
 </div></header>
 
-<div class="crumbs">Home / Shop / Vitals Supergreens Stack</div>
+<div class="crumbs b">Home / Shop / Vitals Supergreens Stack</div>
 <main class="pdp">
   <section class="gal">
-    <div class="hero">
-      <img id="heroImg" src="hero-v3.jpg" alt="Vitals Supergreens Stack">
-      <div class="pill"><b>✓</b><span><strong>Clinician’s Choice</strong> <span class="st">★★★</span> 2026 Daily Greens Award</span></div>
-      <div class="ov"><h2>Replace 20+ Supplements For Just $6.09/Day</h2><p>75 vitamins, minerals and whole-food greens in one scoop. One habit, every base covered.</p></div>
-      <div class="badge"><div><small>3RD</small>PARTY<br>TESTED</div></div>
+    <div class="hero b">
+      <img id="heroImg" class="b" src="hero-v3.jpg" alt="Vitals Supergreens Stack">
+      <div class="pill b"><b>✓</b><span><strong>Clinician’s Choice</strong> <span class="st">★★★</span> 2026 Daily Greens Award</span></div>
+      <div class="ov b"><h2>Replace 20+ Supplements For Just $6.09/Day</h2><p>75 vitamins, minerals and whole-food greens in one scoop. One habit, every base covered.</p></div>
+      <div class="badge b"><div><small>3RD</small>PARTY<br>TESTED</div></div>
     </div>
-    <div class="thumbs" id="thumbs">
+    <div class="thumbs b" id="thumbs">
       <div class="on"><img src="hero-v3.jpg" alt=""></div>
       <div><img src="tub.png" alt="" style="object-fit:contain;background:#eef2ee"></div>
       <div><img src="thumb2.jpg" alt=""></div>
@@ -129,29 +140,29 @@ footer .copy{max-width:1280px;margin:36px auto 0;border-top:1px solid rgba(255,2
     </div>
   </section>
 
-  <section class="buy">
-    <div class="stars"><span class="s">★★★★★</span><strong>4.9</strong><span>|</span><u>12,460 reviews</u></div>
-    <div class="kicker">Daily greens · 30 servings</div>
-    <h1>Vitals Supergreens Stack</h1>
-    <p class="lead">75 vitamins, minerals and whole-food sourced greens in one daily scoop. Energy, gut health and immunity, without the pile of pills.</p>
-    <ul class="checks">
+  <section class="buy"><div class="skel" id="skel"><i style="width:38%"></i><i class="t"></i><i style="width:92%"></i><i style="width:84%"></i><i style="width:66%"></i><i style="width:58%"></i><i class="btn"></i></div>
+    <div class="stars b"><span class="s">★★★★★</span><strong>4.9</strong><span>|</span><u>12,460 reviews</u></div>
+    <div class="kicker b">Daily greens · 30 servings</div>
+    <h1 class="b">Vitals Supergreens Stack</h1>
+    <p class="lead b">75 vitamins, minerals and whole-food sourced greens in one daily scoop. Energy, gut health and immunity, without the pile of pills.</p>
+    <ul class="checks b">
       <li><svg viewBox="0 0 24 24" fill="none" stroke="#2e7d4f" stroke-width="2.4"><circle cx="12" cy="12" r="10" stroke="#cfe3d6"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>Replaces your multivitamin, probiotic, greens powder and vitamin C</li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="#2e7d4f" stroke-width="2.4"><circle cx="12" cy="12" r="10" stroke="#cfe3d6"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>Third-party tested · no added sugar · vegan, gluten-free, non-GMO</li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="#2e7d4f" stroke-width="2.4"><circle cx="12" cy="12" r="10" stroke="#cfe3d6"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>Tastes like fresh green juice, not grass</li>
     </ul>
-    <div class="lbl"><span>Select flavor</span><b>Original</b></div>
-    <div class="opts"><div class="opt on">Original</div><div class="opt">Lemon Mint</div><div class="opt">Berry</div></div>
-    <div class="lbl"><span>Select plan</span></div>
-    <div class="plans">
+    <div class="lbl b"><span>Select flavor</span><b>Original</b></div>
+    <div class="opts b"><div class="opt on">Original</div><div class="opt">Lemon Mint</div><div class="opt">Berry</div></div>
+    <div class="lbl b"><span>Select plan</span></div>
+    <div class="plans b">
       <div class="plan on"><span class="tag">Most popular</span><span class="r"></span><div><div class="t">Subscribe &amp; Save 25%</div><div class="d">Delivered monthly · $1.97 per serving · pause or cancel anytime</div></div><div class="p">$59<s>$79</s></div></div>
       <div class="plan"><span class="r"></span><div><div class="t">One-time purchase</div><div class="d">30 servings · $2.63 per serving</div></div><div class="p">$79</div></div>
     </div>
-    <div class="cta">
+    <div class="cta b">
       <button class="btn add">Add to cart <span>·</span> <span>$59.00</span></button>
       <button class="btn shop">Buy with <b>shop</b>Pay</button>
     </div>
-    <div class="trust"><span>🚚 Free shipping</span><span>↩ 60-day guarantee</span><span>🔒 Secure checkout</span></div>
-    <div class="acc">
+    <div class="trust b"><span>🚚 Free shipping</span><span>↩ 60-day guarantee</span><span>🔒 Secure checkout</span></div>
+    <div class="acc b">
       <details open><summary>What’s inside</summary><p>Spirulina, chlorella, wheatgrass, barley grass, broccoli sprout, ashwagandha, rhodiola, 7 billion CFU probiotics, digestive enzymes, vitamins A, C, D3, E, K2 and the full B-complex, zinc, magnesium and selenium.</p></details>
       <details><summary>How to use</summary><p>One scoop in 250 ml of cold water, first thing in the morning. Shake, sip, done.</p></details>
       <details><summary>Shipping &amp; returns</summary><p>Ships within 24 hours. Free shipping on orders over $50. Not for you? Keep the tub, get a full refund within 60 days.</p></details>
@@ -159,13 +170,13 @@ footer .copy{max-width:1280px;margin:36px auto 0;border-top:1px solid rgba(255,2
   </section>
 </main>
 
-<section class="press"><div><span>As seen in</span><b>WELL+GOOD</b><b>Forbes</b><b>MEN’S HEALTH</b><b>SHAPE</b><b>Healthline</b></div></section>
-<section class="feat">
+<section class="press b"><div><span>As seen in</span><b>WELL+GOOD</b><b>Forbes</b><b>MEN’S HEALTH</b><b>SHAPE</b><b>Healthline</b></div></section>
+<section class="feat b">
   <article><h3>75</h3><h4>nutrients in one scoop</h4><p>Vitamins, minerals, adaptogens, probiotics and whole-food greens, dosed to work together.</p></article>
   <article><h3>$6.09</h3><h4>per day instead of $42</h4><p>What the same stack costs when you buy twenty bottles separately.</p></article>
   <article><h3>14 days</h3><h4>to feel the difference</h4><p>Most members report steadier energy and better digestion within two weeks.</p></article>
 </section>
-<section class="rev">
+<section class="rev b">
   <h2>12,460 five-star mornings</h2>
   <div class="g">
     <article><div class="s">★★★★★</div><p>“Replaced my multivitamin, my probiotic and my 3pm coffee. One scoop and I’m set.”</p><small>Hannah R. · Verified buyer</small></article>
@@ -173,7 +184,7 @@ footer .copy{max-width:1280px;margin:36px auto 0;border-top:1px solid rgba(255,2
     <article><div class="s">★★★★★</div><p>“Bloating gone in a week. I’ve tried four greens powders, this is the one that stuck.”</p><small>Priya S. · Verified buyer</small></article>
   </div>
 </section>
-<footer>
+<footer class="b">
   <div class="cols">
     <div><h5>Vitals</h5><p style="max-width:320px;font-size:13px;color:#9fb7a7">Daily nutrition, simplified. One scoop, every base covered.</p></div>
     <div><h5>Shop</h5><ul><li>Supergreens Stack</li><li>Starter Kit</li><li>Travel Packs</li><li>Shaker</li></ul></div>
@@ -186,6 +197,46 @@ footer .copy{max-width:1280px;margin:36px auto 0;border-top:1px solid rgba(255,2
 document.querySelectorAll('.thumbs div').forEach(function(t){t.addEventListener('click',function(){document.querySelectorAll('.thumbs div').forEach(function(x){x.classList.remove('on')});t.classList.add('on');var img=t.querySelector('img');var h=document.getElementById('heroImg');h.src=img.getAttribute('src');h.style.objectFit=img.style.objectFit||'cover';h.style.background=img.style.background||'';});});
 document.querySelectorAll('.opt').forEach(function(o){o.onclick=function(){document.querySelectorAll('.opt').forEach(function(x){x.classList.remove('on')});o.classList.add('on');document.querySelector('.lbl b').textContent=o.textContent}});
 document.querySelectorAll('.plan').forEach(function(p){p.onclick=function(){document.querySelectorAll('.plan').forEach(function(x){x.classList.remove('on')});p.classList.add('on');document.querySelector('.btn.add span:last-child').textContent=p.querySelector('.p').firstChild.textContent+'.00'}});
+</script>
+
+<div id="ag"></div>
+<script>
+(function(){
+var q=new URLSearchParams(location.search);var SPEED=Math.max(.2,parseFloat(q.get('speed')||'1'));var STATIC=q.has('static');
+var AG=[['#7c3aed','Layout'],['#16a34a','Copy'],['#ef4444','Photos'],['#f59e0b','Offer'],['#2563eb','Reviews'],['#db2777','Checkout'],['#0891b2','SEO'],['#65a30d',''],['#9333ea',''],['#dc2626',''],['#0d9488',''],['#ea580c','']];
+var SVG='<svg viewBox="0 0 16 20"><path d="M1.2 1.2l5.6 15.2 2.1-6.3 6.3-2.1z" fill="var(--c)" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/></svg>';
+var layer=document.getElementById('ag');
+var curs=AG.map(function(a){var d=document.createElement('div');d.className='cur';d.style.setProperty('--c',a[0]);d.innerHTML=SVG+(a[1]?'<span>'+a[1]+'</span>':'');layer.appendChild(d);return {el:d,x:0,y:0,tx:0,ty:0,v:.07+Math.random()*.07,ph:Math.random()*6.28,amp:1.5+Math.random()*2.5}});
+function rect(el){var r=el.getBoundingClientRect();return {x:r.left+scrollX,y:r.top+scrollY,w:r.width,h:r.height}}
+function sendTo(c,el,fx,fy){if(!el)return;var r=rect(el);c.tx=r.x+r.w*(fx==null?Math.random():fx);c.ty=r.y+r.h*(fy==null?Math.random():fy)}
+function pick(n){var out=[],pool=curs.slice();while(n-->0&&pool.length){out.push(pool.splice(Math.floor(Math.random()*pool.length),1)[0])}return out}
+var $=function(sel){return document.querySelector(sel)};var $$=function(sel){return Array.prototype.slice.call(document.querySelectorAll(sel))};
+var all=$$('.b');var skel=document.getElementById('skel');var timers=[];var mode='idle';var t0=0;
+function show(sels,ncur){var els=[];sels.forEach(function(sl){$$(sl).forEach(function(e){e.classList.add('in');els.push(e)})});pick(ncur||2).forEach(function(c,i){sendTo(c,els[i%els.length])})}
+function cluster(){var cx=scrollX+innerWidth*.5,cy=scrollY+innerHeight*.42;curs.forEach(function(c,i){var a=i/curs.length*6.28;c.x=c.tx=cx+Math.cos(a)*40;c.y=c.ty=cy+Math.sin(a)*26;c.el.classList.add('on')})}
+function at(ms,fn){timers.push(setTimeout(fn,ms/SPEED))}
+function reset(){timers.forEach(clearTimeout);timers=[];all.forEach(function(e){e.classList.remove('in')});skel.classList.remove('off');mode='build'}
+function build(){reset();cluster();
+ at(650,function(){show(['.hero'],0);skel.classList.add('in');pick(4).forEach(function(c,i){sendTo(c,$('.hero'),[.1,.9,.5,.5][i],[.1,.1,.9,.5][i])});pick(3).forEach(function(c,i){sendTo(c,skel.children[i])})});
+ at(1300,function(){show(['#heroImg'],3)});
+ at(1500,function(){show(['.pill','.ov','.badge'],3)});
+ at(1650,function(){show(['.bar','header','.crumbs'],3)});
+ at(1800,function(){skel.classList.add('off');show(['.stars','.kicker','h1'],3)});
+ at(2000,function(){show(['.lead','.checks'],2)});
+ at(2200,function(){show(['.lbl','.opts'],2)});
+ at(2400,function(){show(['.plans'],2)});
+ at(2600,function(){show(['.cta','.trust'],3)});
+ at(2800,function(){show(['.acc','.thumbs'],2)});
+ at(3000,function(){show(['.press','.feat','.rev','footer'],2)});
+ at(3300,function(){mode='wander'});
+}
+function wanderTick(){if(mode!=='wander')return;var vis=$$('.b.in').filter(function(e){var r=rect(e);return r.w>40&&r.h>12&&r.y<scrollY+innerHeight&&r.y+r.h>scrollY});if(vis.length){pick(1+Math.floor(Math.random()*2)).forEach(function(c){sendTo(c,vis[Math.floor(Math.random()*vis.length)])})}setTimeout(wanderTick,(500+Math.random()*900)/SPEED)}
+function loop(){var t=performance.now()/1000;curs.forEach(function(c){c.x+=(c.tx-c.x)*c.v;c.y+=(c.ty-c.y)*c.v;var jx=Math.sin(t*2.1+c.ph)*c.amp,jy=Math.cos(t*1.7+c.ph)*c.amp;c.el.style.transform='translate('+(c.x+jx)+'px,'+(c.y+jy)+'px)'});requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+if(STATIC){document.documentElement.classList.add('noanim');all.forEach(function(e){e.classList.add('in')});skel.classList.add('off');cluster();mode='wander'}else{build()}
+wanderTick();
+document.addEventListener('keydown',function(e){if(e.key==='r'||e.key==='R'||e.key==='к'||e.key==='К'){window.scrollTo(0,0);build()}});
+})();
 </script>
 </body>
 </html>
