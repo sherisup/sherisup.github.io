@@ -1,0 +1,52 @@
+[
+ {
+  "id": "01-gut-friendly-fizz",
+  "h": "GUT-FRIENDLY FIZZ.\nZERO JUNK.",
+  "name": "Zero junk"
+ },
+ {
+  "id": "02-two-grams-sugar",
+  "h": "2G SUGAR.\nALL THE FLAVOR.",
+  "name": "2g sugar"
+ },
+ {
+  "id": "03-live-cultures",
+  "h": "BILLIONS OF\nLIVE CULTURES.",
+  "name": "Live cultures"
+ },
+ {
+  "id": "04-three-pm-soda",
+  "h": "YOUR 3PM SODA,\nUPGRADED.",
+  "name": "3pm soda"
+ },
+ {
+  "id": "05-brewed-small",
+  "h": "BREWED SMALL.\nSHIPPED COLD.",
+  "name": "Shipped cold"
+ },
+ {
+  "id": "06-berry-ginger-yuzu",
+  "h": "BERRY. GINGER.\nYUZU.",
+  "name": "Three flavors"
+ },
+ {
+  "id": "07-quit-soda",
+  "h": "\"I QUIT SODA\nFOR THIS.\"",
+  "name": "Quit soda"
+ },
+ {
+  "id": "08-twelve-pack",
+  "h": "12-PACK.\nFREE SHIPPING.",
+  "name": "12-pack"
+ },
+ {
+  "id": "09-meet-booch",
+  "h": "BLOAT?\nMEET BOOCH.",
+  "name": "Meet booch"
+ },
+ {
+  "id": "10-subscribe-save",
+  "h": "SUBSCRIBE.\nSAVE 20%.",
+  "name": "Subscribe & save"
+ }
+]
