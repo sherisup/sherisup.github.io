@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Timer</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+html,body{height:100%;margin:0;background:#1c1c1e;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;overflow:hidden;cursor:none}
+.top{position:absolute;left:28px;top:22px;display:flex;gap:18px;color:#9a9aa0;font-size:15px;align-items:center}.top b{color:#fff;font-weight:600}
+.dots{position:absolute;left:18px;top:14px;display:flex;gap:7px}.dots i{width:12px;height:12px;border-radius:50%;background:#ff5f57}.dots i:nth-child(2){background:#febc2e}.dots i:nth-child(3){background:#28c840}
+.wrap{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px}
+.ring{position:relative;width:62vmin;height:62vmin}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring .n{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:17vmin;font-weight:200;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.lbl{position:absolute;left:0;right:0;bottom:18%;text-align:center;color:#8e8e93;font-size:3vmin}
+.btn{width:44vmin;height:7vmin;border-radius:5vmin;background:#0a84ff;display:flex;align-items:center;justify-content:center;font-size:3.2vmin;font-weight:600}
+.btn.on{background:#ff453a}
+</style></head><body>
+<div class="dots"><i></i><i></i><i></i></div>
+<div class="top"><span>World Clock</span><span>Alarms</span><span>Stopwatch</span><b>Timers</b></div>
+<div class="wrap"><div class="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="none" stroke="#2c2c2e" stroke-width="3"/><circle id="arc" cx="50" cy="50" r="46" fill="none" stroke="#ff9f0a" stroke-width="3" stroke-linecap="round" stroke-dasharray="289" stroke-dashoffset="0"/></svg><div class="n" id="n">15:00</div><div class="lbl" id="lbl">Lock in</div></div><div class="btn" id="btn">Start</div></div>
+<script>
+let total=15*60,left=total,iv=null;const n=document.getElementById('n'),arc=document.getElementById('arc'),btn=document.getElementById('btn');
+function draw(){const m=Math.floor(left/60),s=left%60;n.textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');arc.style.strokeDashoffset=289*(1-left/total)}
+function toggle(){if(iv){clearInterval(iv);iv=null;btn.textContent='Start';btn.classList.remove('on');return}btn.textContent='Pause';btn.classList.add('on');iv=setInterval(()=>{if(left>0){left--;draw()}},1000)}
+function reset(){if(iv){clearInterval(iv);iv=null}left=total;btn.textContent='Start';btn.classList.remove('on');draw()}
+btn.onclick=toggle;addEventListener('keydown',e=>{if(e.key===' '||e.key==='s'||e.key==='S')toggle();if(e.key==='r'||e.key==='R')reset()});draw();
+</script></body></html>

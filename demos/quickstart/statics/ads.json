@@ -1,0 +1,52 @@
+[
+ {
+  "id": "01-quit-coffee",
+  "h": "\"I QUIT COFFEE\nFOR THIS.\"",
+  "name": "Quit coffee"
+ },
+ {
+  "id": "02-calm-energy",
+  "h": "CALM ENERGY.\nNO CRASH.",
+  "name": "Calm energy"
+ },
+ {
+  "id": "03-one-dollar-cup",
+  "h": "CEREMONIAL GRADE.\n$1 A CUP.",
+  "name": "$1 a cup"
+ },
+ {
+  "id": "04-whisk-sip-glow",
+  "h": "WHISK. SIP.\nGLOW.",
+  "name": "Whisk sip glow"
+ },
+ {
+  "id": "05-thirty-servings",
+  "h": "30 SERVINGS.\nFREE SHIPPING.",
+  "name": "30 servings"
+ },
+ {
+  "id": "06-no-jitters",
+  "h": "YOUR 3PM,\nWITHOUT THE JITTERS.",
+  "name": "No jitters"
+ },
+ {
+  "id": "07-antioxidants",
+  "h": "137× THE ANTIOXIDANTS\nOF GREEN TEA.",
+  "name": "Antioxidants"
+ },
+ {
+  "id": "08-starter-kit",
+  "h": "STARTER KIT:\nTIN + WHISK + SCOOP.",
+  "name": "Starter kit"
+ },
+ {
+  "id": "09-made-in-uji",
+  "h": "SHADE-GROWN\nIN UJI, JAPAN.",
+  "name": "Uji, Japan"
+ },
+ {
+  "id": "10-subscribe-save",
+  "h": "SUBSCRIBE.\nSAVE 20%.",
+  "name": "Subscribe & save"
+ }
+]

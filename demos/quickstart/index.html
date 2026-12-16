@@ -1,0 +1,171 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Ryze · Quick Starts</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0e;--side:#0e0e14;--panel:#15151d;--panel2:#1b1b25;--line:#24242f;--tx:#ececf1;--mut:#8d8d9c;--acc1:#ff4fd8;--acc2:#7c5cff;--ok:#22c55e}
+*{box-sizing:border-box}html,body{height:100%;margin:0;background:var(--bg);color:var(--tx);font-family:Inter,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-size:14px;overflow:hidden}
+a{color:inherit;text-decoration:none}
+.app{display:grid;grid-template-columns:232px 1fr;height:100%}
+aside{background:var(--side);border-right:1px solid var(--line);padding:16px 12px;display:flex;flex-direction:column;gap:6px;overflow:hidden}
+.logo{display:flex;align-items:center;gap:9px;padding:4px 8px 12px;font-weight:800;font-size:17px;letter-spacing:-.01em}.logo i{font-style:normal;color:#fff;font-size:22px;line-height:1}.logo b{font-size:10px;font-weight:700;background:linear-gradient(90deg,var(--acc1),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent;border:1px solid #3a2a4a;border-radius:6px;padding:1px 5px;margin-left:2px}
+.proj{display:flex;align-items:center;justify-content:space-between;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-weight:600;font-size:13px;margin-bottom:8px}.proj span{color:var(--mut);font-weight:500}
+.sec{color:#5f5f6e;font-size:10.5px;font-weight:700;letter-spacing:.09em;padding:14px 8px 4px;text-transform:uppercase}
+.nav{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:9px;color:#c9c9d3;font-weight:500;font-size:13.5px}.nav svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:.85}.nav.on{background:var(--panel2);color:#fff}.nav .tag{margin-left:auto;font-size:10px;font-weight:700;color:var(--acc1)}
+.me{margin-top:auto;display:flex;align-items:center;gap:10px;padding:8px 10px;border-top:1px solid var(--line);font-size:13px}.me .av{width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#f9a8d4,#c084fc);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:11px;color:#2a1a3a}.me small{display:block;color:var(--mut);font-size:11px}
+main{position:relative;overflow:hidden auto;height:100%}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;padding:14px 28px;background:linear-gradient(var(--bg),rgba(10,10,14,.85) 70%,transparent)}
+.search{flex:1;max-width:520px;display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;color:var(--mut);font-size:13.5px}
+.top .up{margin-left:auto;background:linear-gradient(90deg,var(--acc1),var(--acc2));color:#fff;font-weight:700;font-size:12.5px;border-radius:10px;padding:9px 14px}
+.wrap{padding:6px 28px 60px;max-width:1220px}
+h1{font-size:22px;font-weight:800;letter-spacing:-.02em;margin:10px 0 14px}h2{font-size:16px;font-weight:700;margin:30px 0 12px}h2 small{color:var(--mut);font-weight:500;font-size:12.5px;margin-left:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tile{position:relative;aspect-ratio:16/9.6;border-radius:16px;overflow:hidden;background:var(--panel);border:1px solid var(--line);cursor:pointer;transition:transform .18s,border-color .18s,box-shadow .18s}
+.tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.tile:hover{transform:translateY(-2px);border-color:#4a3a6a;box-shadow:0 10px 40px rgba(124,92,255,.22)}.tile:hover img{transform:scale(1.04)}
+.tile:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.78))}
+.tile .lb{position:absolute;left:14px;bottom:12px;z-index:2;display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;text-shadow:0 1px 2px rgba(0,0,0,.6)}.tile .lb i{display:inline-flex;width:22px;height:22px;border-radius:7px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);align-items:center;justify-content:center;font-style:normal;font-size:12px}
+.tile .new{position:absolute;right:12px;top:12px;z-index:2;font-size:10.5px;font-weight:800;letter-spacing:.04em;background:linear-gradient(90deg,var(--acc1),var(--acc2));border-radius:7px;padding:3px 7px}
+.tile.hot{border-color:#6a4aa0;box-shadow:0 0 0 2px rgba(255,79,216,.35),0 12px 44px rgba(124,92,255,.28)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 13px;font-size:12.5px;color:#c9c9d3;display:flex;gap:7px;align-items:center}.chip i{font-style:normal;opacity:.8}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.card div{padding:10px 12px;font-size:12.5px;font-weight:600}.card div small{display:block;color:var(--mut);font-weight:500;margin-top:2px}
+.hero{position:relative;border-radius:18px;overflow:hidden;background:linear-gradient(120deg,#1a1230,#0f1a2a 60%,#101a18);border:1px solid #2a2440;padding:22px 24px 20px;margin:4px 0 26px}
+.hero h3{margin:0 0 4px;font-size:20px;font-weight:800;letter-spacing:-.02em}.hero p{margin:0 0 14px;color:#a9a9bb;font-size:13px}
+.hero .bar{display:flex;align-items:center;gap:10px;background:rgba(0,0,0,.35);border:1px solid #2e2e3e;border-radius:14px;padding:12px 14px;color:#8d8d9c;font-size:13.5px;max-width:760px}.hero .bar b{margin-left:auto;background:linear-gradient(90deg,var(--acc1),var(--acc2));color:#fff;border-radius:9px;padding:7px 12px;font-size:12px;font-weight:700}
+.hero .modes{position:absolute;right:22px;top:22px;display:flex;gap:6px;background:rgba(0,0,0,.35);border:1px solid #2e2e3e;border-radius:10px;padding:4px}.hero .modes span{padding:6px 11px;border-radius:7px;font-size:12px;font-weight:600;color:#b9b9c6}.hero .modes span.on{background:#2a2440;color:#fff}
+/* form */
+.form{display:grid;grid-template-columns:1fr 440px;gap:22px;align-items:start;padding-top:4px}
+.prev{position:relative;border-radius:18px;overflow:hidden;background:var(--panel);border:1px solid var(--line);min-height:520px;align-self:stretch;display:flex;align-items:center;justify-content:center}
+.prev img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;filter:brightness(.55) saturate(.9)}.prev .ph{position:relative;z-index:1;text-align:center;color:#d9d9e3}.prev .ph b{display:block;font-size:18px;font-weight:700;margin-bottom:6px}.prev .ph span{color:#b9b9c6;font-size:13px}
+.prev .pill{position:absolute;left:16px;top:16px;z-index:2;background:rgba(0,0,0,.45);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:6px 11px;font-size:12px;font-weight:600}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px 16px 14px;display:flex;flex-direction:column;gap:10px}
+.panel .hd{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}.panel .hd i{display:inline-flex;width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--acc1),var(--acc2));align-items:center;justify-content:center;font-style:normal;font-size:15px}.panel .hd em{font-style:normal;background:linear-gradient(90deg,var(--acc1),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.panel label{display:flex;justify-content:space-between;font-weight:700;font-size:13px;color:#d6d6df}.panel label span{color:var(--mut);font-weight:500;font-size:11.5px}
+.ta{background:#0f0f15;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:12px;line-height:1.45;color:#cfcfda;white-space:pre-wrap;min-height:120px;max-height:150px;overflow:hidden;position:relative}.ta .cnt{position:absolute;right:10px;bottom:6px;font-size:10.5px;color:#6f6f7e}
+.fchips{display:flex;gap:7px;flex-wrap:wrap}.fchip{border:1px solid var(--line);background:#0f0f15;border-radius:999px;padding:6px 11px;font-size:11.5px;color:#c9c9d3;display:flex;gap:6px;align-items:center;cursor:pointer}.fchip.on{border-color:#ff4fd8;background:linear-gradient(90deg,rgba(255,79,216,.18),rgba(124,92,255,.18));color:#fff}.fchip i{font-style:normal;font-size:11px}
+.slider{display:flex;align-items:center;gap:12px}.slider .tr{flex:1;height:4px;border-radius:4px;background:#2a2a36;position:relative}.slider .tr b{position:absolute;left:0;top:0;height:100%;width:21%;border-radius:4px;background:linear-gradient(90deg,var(--acc1),var(--acc2))}.slider .tr i{position:absolute;left:21%;top:50%;width:16px;height:16px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);box-shadow:0 0 0 4px rgba(255,79,216,.25)}.slider .v{font-weight:800;font-size:13px;min-width:38px;text-align:right}
+.drop{border:1px dashed #33333f;border-radius:12px;padding:8px 12px;display:flex;align-items:center;gap:12px;font-size:12.5px;color:#c9c9d3}.drop img{width:40px;height:40px;border-radius:9px;object-fit:cover}.drop small{display:block;color:var(--mut);font-size:11px;margin-top:2px}.drop .opt{color:var(--mut);font-size:11px;margin-left:auto}
+.go{margin-top:2px;background:linear-gradient(90deg,var(--acc1),var(--acc2));color:#fff;font-weight:800;font-size:14.5px;border:0;border-radius:12px;padding:13px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 8px 30px rgba(255,79,216,.25)}.go:hover{filter:brightness(1.06)}
+.back{display:inline-flex;align-items:center;gap:6px;color:var(--mut);font-size:12.5px;margin:4px 0 10px;cursor:pointer}
+/* done */
+.dhd{display:flex;align-items:center;gap:14px;margin:4px 0 16px}.dhd h1{margin:0}.st{display:flex;align-items:center;gap:8px;font-weight:700;font-size:12.5px;border-radius:999px;padding:7px 12px;background:var(--panel);border:1px solid var(--line)}.st .dot{width:8px;height:8px;border-radius:50%;background:#f59e0b;box-shadow:0 0 0 4px rgba(245,158,11,.2);animation:pulse 1s infinite}.st.ok .dot{background:var(--ok);box-shadow:0 0 0 4px rgba(34,197,94,.2);animation:none}
+@keyframes pulse{50%{opacity:.4}}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.ad{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:var(--panel);border:1px solid var(--line)}
+.ad .sk{position:absolute;inset:0;background:linear-gradient(100deg,#15151d 30%,#1f1f2a 50%,#15151d 70%);background-size:200% 100%;animation:sh 1.1s linear infinite}@keyframes sh{to{background-position:-200% 0}}
+.ad img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .45s,transform .6s}.ad.on img{opacity:1;transform:none}.ad.on .sk{display:none}
+.ad .n{position:absolute;left:8px;top:8px;z-index:2;font-size:10.5px;font-weight:800;background:rgba(0,0,0,.5);backdrop-filter:blur(6px);border-radius:6px;padding:3px 6px;opacity:0;transition:opacity .3s}.ad.on .n{opacity:1}
+.push{margin-top:18px;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s}.push.on{opacity:1;transform:none}
+.push .ph{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);font-weight:700;font-size:13px}.push .ph img{width:18px;height:18px}.push .ph .r{margin-left:auto;color:var(--mut);font-weight:500;font-size:12px}
+.push table{width:100%;border-collapse:collapse;font-size:12.5px}.push th{text-align:left;color:var(--mut);font-weight:600;font-size:11px;padding:8px 16px;border-bottom:1px solid var(--line)}.push td{padding:9px 16px;border-bottom:1px solid #1d1d27}.push tr{opacity:0;transform:translateX(-6px);transition:opacity .3s,transform .3s}.push tr.on{opacity:1;transform:none}.push thead tr{opacity:1;transform:none}
+.sw{display:inline-flex;align-items:center;gap:6px}.sw i{width:8px;height:8px;border-radius:50%;background:var(--ok)}.sw.rev i{background:#f59e0b}
+.btnline{display:flex;gap:10px;align-items:center;margin-top:14px}.btn2{background:var(--panel2);border:1px solid var(--line);color:#e5e5ee;border-radius:11px;padding:11px 16px;font-weight:700;font-size:13px}.btn2.p{background:linear-gradient(90deg,var(--acc1),var(--acc2));border-color:transparent}
+.toast{position:fixed;right:24px;bottom:24px;z-index:20;background:#111118;border:1px solid #2b2b38;border-radius:14px;padding:12px 16px;font-size:13px;font-weight:600;display:flex;align-items:center;gap:10px;box-shadow:0 10px 40px rgba(0,0,0,.5);opacity:0;transform:translateY(10px);transition:opacity .3s,transform .3s}.toast.on{opacity:1;transform:none}.toast b{color:var(--ok)}
+[hidden]{display:none!important}
+</style></head><body>
+<div class="app">
+<aside>
+ <div class="logo"><i>✳</i>Ryze<b>BETA</b></div>
+ <div class="proj">Personal Project <span>▾</span></div>
+ <a class="nav on"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>Home</a>
+ <a class="nav"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Co-founder</a>
+ <div class="sec">Tools</div>
+ <a class="nav"><svg viewBox="0 0 24 24"><path d="M3 9l1-5h16l1 5M3 9v11h18V9M3 9c0 2 2 3 3 3s3-1 3-3c0 2 2 3 3 3s3-1 3-3c0 2 2 3 3 3s3-1 3-3"/></svg>Store</a>
+ <a class="nav"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg>Creatives<span class="tag">New</span></a>
+ <a class="nav"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg>Video</a>
+ <a class="nav"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 20V9"/></svg>Landing page</a>
+ <a class="nav"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email</a>
+ <div class="sec">Assets</div>
+ <a class="nav"><svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8"/></svg>Products</a>
+ <a class="nav"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="8" cy="10" r="1.2"/><circle cx="12" cy="7.5" r="1.2"/><circle cx="16" cy="10" r="1.2"/><path d="M12 21c-2 0-3-1.5-2-3s3-1 3-3 2-3 4-2"/></svg>Brand kit</a>
+ <a class="nav"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Media</a>
+ <a class="nav"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="6" height="6" rx="1.5"/><rect x="15" y="15" width="6" height="6" rx="1.5"/><path d="M9 6h6a3 3 0 0 1 3 3v6"/></svg>Workflows</a>
+ <div class="me"><div class="av">IR</div><div>Iris<small>Free plan · 3 projects</small></div></div>
+</aside>
+<main id="main">
+ <div class="top"><div class="search">⌕&nbsp; Search templates, tools, products…</div><div class="up">Upgrade</div></div>
+ <div class="wrap">
+
+ <section id="dash">
+  <div class="hero"><div class="modes"><span>Chat Mode</span><span class="on">Director Mode</span></div><h3>What are we launching today, Iris?</h3><p>Describe a product and the agents build the store, the creatives and the Meta campaign.</p><div class="bar">✳&nbsp; Describe your product or drop a photo…<b>Start</b></div></div>
+  <h1>Quick Starts</h1>
+  <div class="tiles">
+   <div class="tile" data-go="store"><img src="../vitals/hero-v3.jpg" alt=""><div class="lb"><i>🏪</i>Launch Store</div></div>
+   <div class="tile" data-go="form" id="tileAds"><img src="statics/out/02-calm-energy.jpg" alt=""><span class="new">NEW</span><div class="lb"><i>▶</i>Meta Ads</div></div>
+   <div class="tile"><img src="../sown/statics/out/02-bloating-finally-gone.jpg" alt=""><div class="lb"><i>🎥</i>UGC Ads</div></div>
+   <div class="tile"><img src="../vitals/thumb2.jpg" alt=""><div class="lb"><i>🧾</i>Product Page</div></div>
+   <div class="tile"><img src="../sown/statics/out/09-free-welcome-kit.jpg" alt=""><div class="lb"><i>✉️</i>Email Flow</div></div>
+   <div class="tile"><img src="../drink/statics/out/07-quit-soda.jpg" alt=""><span class="new">NEW</span><div class="lb"><i>♪</i>TikTok Shop</div></div>
+  </div>
+  <h2>Inspirations</h2>
+  <div class="chips"><span class="chip"><i>🔥</i>Trending Templates</span><span class="chip"><i>🏪</i>Launch Store</span><span class="chip"><i>▶</i>Meta Ads</span><span class="chip"><i>🎥</i>UGC Ads</span><span class="chip"><i>🧾</i>Product Page</span><span class="chip"><i>✉️</i>Email Flow</span><span class="chip"><i>📈</i>Scale Winners</span></div>
+  <h2>Trending Templates<small>Stay ahead with the newest trending templates</small></h2>
+  <div class="cards">
+   <div class="card"><img src="../drink/statics/out/01-gut-friendly-fizz.jpg" alt=""><div>Kombucha launch<small>Store + 10 Meta ads</small></div></div>
+   <div class="card"><img src="../sown/statics/out/08-twelve-thousand-reviews.jpg" alt=""><div>Probiotic UGC pack<small>10 UGC-style creatives</small></div></div>
+   <div class="card"><img src="../../chomp/img/grid-coral.webp" alt=""><div>Chips drop<small>Landing + ads</small></div></div>
+   <div class="card"><img src="../vitals/thumb3.jpg" alt=""><div>Supergreens PDP<small>Product page in 60 s</small></div></div>
+  </div>
+ </section>
+
+ <section id="form" hidden>
+  <div class="back" data-go="dash">‹ Quick Starts</div>
+  <div class="form">
+   <div class="prev"><img src="statics/upload.jpg" alt=""><div class="pill">Preview</div><div class="ph"><b>Your ads will appear here</b><span>10 Meta feed creatives · 4:5 · pushed to your ad account</span></div></div>
+   <div class="panel">
+    <div class="hd"><i>▶</i><em>Meta Ads</em></div>
+    <label>What are you selling? <span>Paste your product notes</span></label>
+    <div class="ta" id="ta">Product: ceremonial-grade matcha starter kit (30 g tin + bamboo whisk + scoop).
+Cost: $7.80 landed · Price: $34 · Margin: 77%.
+Who: women 22–38 quitting coffee, wellness + “that girl” morning routine.
+Angles: 1) “I quit coffee for this” 2) calm energy, no crash 3) $1 a cup vs $7 at the café 4) 137× the antioxidants of green tea 5) the 30-second whisk ritual.
+Offer: starter kit $34, free shipping, subscribe &amp; save 20%.<span class="cnt">412/1000</span></div>
+    <label>Ad style</label>
+    <div class="fchips"><span class="fchip on" id="chipUGC"><i>✓</i>UGC</span><span class="fchip">Studio</span><span class="fchip">Lifestyle</span><span class="fchip">Meme</span><span class="fchip">Unboxing</span><span class="fchip">Before / After</span></div>
+    <label>Daily budget <span>per campaign</span></label>
+    <div class="slider"><div class="tr"><b></b><i></i></div><div class="v">$43</div></div>
+    <label>Add reference <span>Optional</span></label>
+    <div class="drop" style="padding:7px 12px">📎 Drop a competitor ad or a link<span class="opt">Optional</span></div>
+    <label>Upload your product photo</label>
+    <div class="drop"><img src="statics/upload.jpg" alt=""><div>matcha-tin.jpg<small>1.2 MB · 900×900 · background removed</small></div><span class="opt">✓ Added</span></div>
+    <button class="go" id="go">Launch my ads <span>→</span></button>
+   </div>
+  </div>
+ </section>
+
+ <section id="done" hidden>
+  <div class="back" data-go="form">‹ Meta Ads</div>
+  <div class="dhd"><h1>HANA Matcha · Meta Ads</h1><div class="st" id="st"><span class="dot"></span><span id="stt">Generating 10 creatives…</span></div></div>
+  <div class="grid" id="grid"></div>
+  <div class="push" id="push">
+   <div class="ph"><img src="../_shared/img/meta.svg" alt="">Meta Ads Manager · HANA Matcha · UGC · $43/day<span class="r" id="pr">Pushing…</span></div>
+   <table><thead><tr><th>Ad</th><th>Status</th><th>Budget</th><th>Placement</th><th>Results</th></tr></thead><tbody id="rows"></tbody></table>
+  </div>
+  <div class="btnline"><span class="btn2 p" data-go="dash">Open Ads Manager</span><span class="btn2">Generate 10 more</span></div>
+ </section>
+
+ </div>
+</main>
+</div>
+<div class="toast" id="toast"><b>✓</b><span id="toastt">Pushed to Meta · 10 ads live</span></div>
+<script>
+const q=new URLSearchParams(location.search);const SPEED=parseFloat(q.get('speed')||'1');
+const $=s=>document.querySelector(s);const sleep=ms=>new Promise(r=>setTimeout(r,ms/SPEED));
+const ADS=[["01-quit-coffee","Quit coffee"],["02-calm-energy","Calm energy"],["03-one-dollar-cup","$1 a cup"],["04-whisk-sip-glow","Whisk sip glow"],["05-thirty-servings","30 servings"],["06-no-jitters","No jitters"],["07-antioxidants","Antioxidants"],["08-starter-kit","Starter kit"],["09-made-in-uji","Uji, Japan"],["10-subscribe-save","Subscribe & save"]];
+let run=0;
+function show(v){['dash','form','done'].forEach(id=>{document.getElementById(id).hidden=id!==v});$('#main').scrollTop=0;history.replaceState(null,'',v==='dash'?location.pathname:'?view='+v)}
+document.querySelectorAll('[data-go]').forEach(el=>el.addEventListener('click',e=>{const v=el.dataset.go;if(v==='store')return;if(v==='form'){show('form')}else if(v==='dash'){show('dash')}else if(v==='done'){startDone()}}));
+$('#go').addEventListener('click',startDone);
+async function startDone(){run++;const my=run;show('done');
+ const g=$('#grid');g.innerHTML='';const st=$('#st');st.classList.remove('ok');$('#stt').textContent='Generating 10 creatives…';$('#push').classList.remove('on');$('#rows').innerHTML='';$('#pr').textContent='Pushing…';$('#toast').classList.remove('on');
+ ADS.forEach(([id,n])=>{const d=document.createElement('div');d.className='ad';d.innerHTML=`<div class="sk"></div><img src="statics/out/${id}.jpg" alt=""><span class="n">${n}</span>`;g.appendChild(d)});
+ await sleep(500);
+ const cards=[...g.children];
+ for(let i=0;i<cards.length;i++){if(my!==run)return;cards[i].classList.add('on');$('#stt').textContent=`Generating creatives… ${i+1}/10`;await sleep(420)}
+ await sleep(300);if(my!==run)return;$('#stt').textContent='Pushing to Meta…';$('#push').classList.add('on');await sleep(500);
+ const rows=$('#rows');
+ for(let i=0;i<ADS.length;i++){if(my!==run)return;const tr=document.createElement('tr');tr.innerHTML=`<td>HANA · ${ADS[i][1]} · UGC</td><td><span class="sw rev"><i></i>In review</span></td><td>$43 (CBO)</td><td>Feed, Reels, Stories</td><td>—</td>`;rows.appendChild(tr);await sleep(30);tr.classList.add('on');await sleep(170)}
+ await sleep(500);if(my!==run)return;
+ [...rows.children].forEach((tr,i)=>setTimeout(()=>{const s=tr.querySelector('.sw');s.classList.remove('rev');s.lastChild.textContent='Active'},i*90/SPEED));
+ await sleep(900);if(my!==run)return;$('#pr').textContent='Pushed · 10 ads · Active';st.classList.add('ok');$('#stt').textContent='Live on Meta · 10 ads · $43/day';$('#toast').classList.add('on');
+ await sleep(2500);$('#toast').classList.remove('on');
+}
+const v=q.get('view');if(v==='form')show('form');else if(v==='done'){show('done');startDone()}else show('dash');
+addEventListener('keydown',e=>{if(e.target.tagName==='TEXTAREA')return;const k=e.key.toLowerCase();if(k==='1')show('dash');if(k==='2')show('form');if(k==='3')startDone();if(k==='r'){if(!document.getElementById('done').hidden)startDone();else if(!document.getElementById('form').hidden)show('form');else show('dash')}});
+</script></body></html>

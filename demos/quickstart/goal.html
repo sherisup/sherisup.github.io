@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Goal</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+html,body{height:100%;margin:0;background:#fff;color:#8b8b8f;font-family:Nunito,"Arial Rounded MT Bold","Helvetica Neue",Arial,sans-serif;overflow:hidden;cursor:none}
+.wrap{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1vh;text-align:center}
+.t{font-weight:900;font-size:7.2vw;letter-spacing:.02em;color:#e6477b;min-height:1.25em;line-height:1.25}
+.l{font-weight:700;font-size:2.9vw;min-height:1.35em;line-height:1.35;color:#8b8b8f}
+.g{font-weight:900;font-size:2.9vw;color:#e6477b;background:#fde3ec;border-radius:1.2em;padding:.12em .7em;margin-top:1.2vh;min-height:1.4em;line-height:1.4;visibility:hidden}
+.g.on{visibility:visible}
+.c::after{content:"";display:inline-block;width:.06em;height:.95em;background:currentColor;margin-left:.08em;vertical-align:-.12em;animation:bl .9s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+</style></head><body><div class="wrap"><div class="t" id="t"></div><div class="l" id="l1"></div><div class="l" id="l2"></div><div class="l" id="l3"></div><div class="g" id="g"></div></div>
+<script>
+const q=new URLSearchParams(location.search);const SPEED=parseFloat(q.get('speed')||'1');
+const $=id=>document.getElementById(id);const sleep=ms=>new Promise(r=>setTimeout(r,ms/SPEED));
+let run=0;
+async function type(el,txt,ms=25){const my=run;el.classList.add('c');const base=el.textContent;for(let i=1;i<=txt.length;i++){if(my!==run)return;el.textContent=base+txt.slice(0,i);await sleep(ms)}}
+async function del(el,keep=0,ms=15){const my=run;let s=el.textContent;while(s.length>keep){if(my!==run)return;s=s.slice(0,-1);el.textContent=s;await sleep(ms)}}
+function cur(el){['t','l1','l2','l3','g'].forEach(i=>$(i).classList.remove('c'));if(el)el.classList.add('c')}
+async function play(){run++;const my=run;['t','l1','l2','l3','g'].forEach(i=>{$(i).textContent='';$(i).classList.remove('c','on')});
+ await sleep(150);cur($('t'));await type($('t'),'My savings…');await sleep(120);await del($('t'));await type($('t'),'My bank account…');await sleep(120);await del($('t'));await type($('t'),'BUY MOM A…',30);await sleep(350);
+ cur($('l1'));await type($('l1'),'PORSCHE 911');await sleep(250);await del($('l1'));await type($('l1'),'BMW M4');await sleep(400);
+ cur($('l2'));await type($('l2'),'$25,110 in debt');await sleep(250);await del($('l2'),2);await type($('l2'),'7,000 in debt');await sleep(250);await del($('l2'),1);await type($('l2'),'43.12');await sleep(450);
+ cur($('l3'));await type($('l3'),'Pay it off in 1 year');await sleep(250);await del($('l3'),14);await type($('l3'),'6 months');await sleep(250);await del($('l3'));await type($('l3'),'30 days');await sleep(450);
+ $('g').classList.add('on');cur($('g'));await type($('g'),'Goal: $10k saved');await sleep(300);await del($('g'),6);await type($('g'),'Buy a house');await sleep(300);await del($('g'),6);await type($('g'),'Pay in cash');await sleep(300);cur(null);if(my!==run)return}
+play();addEventListener('keydown',e=>{if(e.key==='r'||e.key==='R')play()});addEventListener('click',()=>play());
+</script></body></html>
