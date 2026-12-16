@@ -1,0 +1,52 @@
+[
+ {
+  "id": "01-call-before-insurance",
+  "h": "INJURED? CALL US\nBEFORE THE INSURANCE.",
+  "name": "Call us first"
+ },
+ {
+  "id": "02-no-win-no-fee",
+  "h": "NO WIN.\nNO FEE.",
+  "name": "No win, no fee"
+ },
+ {
+  "id": "03-free-case-review",
+  "h": "FREE CASE REVIEW\nIN 60 SECONDS.",
+  "name": "Free case review"
+ },
+ {
+  "id": "04-120m-recovered",
+  "h": "$120M RECOVERED\nFOR OUR CLIENTS.",
+  "name": "$120M recovered"
+ },
+ {
+  "id": "05-hurt-at-work",
+  "h": "HURT AT WORK?\nKNOW YOUR RIGHTS.",
+  "name": "Hurt at work"
+ },
+ {
+  "id": "06-we-pick-up",
+  "h": "WE PICK UP.\n24/7.",
+  "name": "We pick up 24/7"
+ },
+ {
+  "id": "07-dont-sign-anything",
+  "h": "DON'T SIGN ANYTHING.\nCALL US FIRST.",
+  "name": "Don't sign"
+ },
+ {
+  "id": "08-five-star-reviews",
+  "h": "500+ FIVE-STAR\nREVIEWS.",
+  "name": "500+ reviews"
+ },
+ {
+  "id": "09-pay-nothing",
+  "h": "YOU PAY NOTHING\nUNTIL WE WIN.",
+  "name": "Pay nothing"
+ },
+ {
+  "id": "10-text-us-photo",
+  "h": "CAR CRASH?\nTEXT US A PHOTO.",
+  "name": "Text us a photo"
+ }
+]
