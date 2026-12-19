@@ -1,0 +1,52 @@
+[
+ {
+  "id": "01-fresh-roasted-every-morning",
+  "h": "FRESH ROASTED\nEVERY MORNING.",
+  "name": "Fresh roasted"
+ },
+ {
+  "id": "02-first-coffee-on-us",
+  "h": "FIRST COFFEE\nON US.",
+  "name": "First coffee on us"
+ },
+ {
+  "id": "03-order-ahead-skip-line",
+  "h": "ORDER AHEAD.\nSKIP THE LINE.",
+  "name": "Order ahead"
+ },
+ {
+  "id": "04-new-pistachio-latte",
+  "h": "NEW: PISTACHIO\nLATTE.",
+  "name": "Pistachio latte"
+ },
+ {
+  "id": "05-open-at-6am",
+  "h": "OPEN AT 6AM.\nBEFORE YOUR BOSS.",
+  "name": "Open at 6am"
+ },
+ {
+  "id": "06-croissants-baked-at-5am",
+  "h": "CROISSANTS\nBAKED AT 5AM.",
+  "name": "Croissants at 5am"
+ },
+ {
+  "id": "07-best-flat-white",
+  "h": "\"BEST FLAT WHITE\nIN TOWN.\"",
+  "name": "Best flat white"
+ },
+ {
+  "id": "08-900-five-star-reviews",
+  "h": "900 FIVE-STAR\nREVIEWS.",
+  "name": "900 reviews"
+ },
+ {
+  "id": "09-free-wifi-all-day",
+  "h": "FREE WIFI.\nSTAY ALL DAY.",
+  "name": "Free wifi"
+ },
+ {
+  "id": "10-tenth-cup-free",
+  "h": "LOYALTY CARD:\n10TH CUP FREE.",
+  "name": "10th cup free"
+ }
+]
